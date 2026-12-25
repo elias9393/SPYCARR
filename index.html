@@ -1446,6 +1446,7 @@ src="https://www.facebook.com/tr?id=1492679082201254&ev=PageView&noscript=1"
           <div class="car-slide"><img src="/images/real-10.jpg" alt="Installation traceur GPS camion Scania"></div>
           <div class="car-slide"><img src="/images/real-2.jpg" alt="Installation traceur GPS Mini Cooper intérieur"></div>
           <div class="car-slide"><img src="/images/real-3.jpg" alt="Installation traceur GPS Renault Kangoo"></div>
+          <div class="car-slide"><img src="/images/real-11.jpg" alt="Installation traceur GPS Citroën C3"></div>
         </div>
       </div>
       <button class="car-btn car-next" onclick="carMove(1)" aria-label="Suivant">&#8594;</button>
@@ -1460,6 +1461,7 @@ src="https://www.facebook.com/tr?id=1492679082201254&ev=PageView&noscript=1"
       <span class="car-dot" onclick="carGo(5)"></span>
       <span class="car-dot" onclick="carGo(6)"></span>
       <span class="car-dot" onclick="carGo(7)"></span>
+      <span class="car-dot" onclick="carGo(8)"></span>
     </div>
 </section>
 
@@ -1624,7 +1626,7 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <script>
 (function(){
-  var cur=0,total=8;
+  var cur=0,total=9;
   function slideW(){
     var isMobile=window.innerWidth<=768;
     return isMobile?100:(100/3+8/document.querySelector('.car-track-wrap').offsetWidth*100);
