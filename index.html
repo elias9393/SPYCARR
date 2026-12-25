@@ -1441,6 +1441,7 @@ src="https://www.facebook.com/tr?id=1492679082201254&ev=PageView&noscript=1"
           <div class="car-slide"><img src="/images/real-5.jpg" alt="Installation traceur GPS véhicule"></div>
           <div class="car-slide"><img src="/images/real-6.jpg" alt="Installation traceur GPS Honda Civic Type R"></div>
           <div class="car-slide"><img src="/images/real-7.jpg" alt="Installation traceur GPS camion benne Iveco"></div>
+          <div class="car-slide"><img src="/images/real-8.jpg" alt="Installation traceur GPS moto BMW"></div>
           <div class="car-slide"><img src="/images/real-2.jpg" alt="Installation traceur GPS Mini Cooper intérieur"></div>
           <div class="car-slide"><img src="/images/real-3.jpg" alt="Installation traceur GPS Renault Kangoo"></div>
           <div class="car-slide"><img src="/images/real-4.jpg" alt="Installation traceur GPS Toyota Auris"></div>
@@ -1456,6 +1457,7 @@ src="https://www.facebook.com/tr?id=1492679082201254&ev=PageView&noscript=1"
       <span class="car-dot" onclick="carGo(3)"></span>
       <span class="car-dot" onclick="carGo(4)"></span>
       <span class="car-dot" onclick="carGo(5)"></span>
+      <span class="car-dot" onclick="carGo(6)"></span>
     </div>
 </section>
 
@@ -1620,7 +1622,7 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <script>
 (function(){
-  var cur=0,total=6;
+  var cur=0,total=7;
   function slideW(){
     var isMobile=window.innerWidth<=768;
     return isMobile?100:(100/3+8/document.querySelector('.car-track-wrap').offsetWidth*100);
